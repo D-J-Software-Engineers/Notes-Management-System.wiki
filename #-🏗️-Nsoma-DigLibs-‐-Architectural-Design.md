@@ -1,4 +1,3 @@
-# 🏗️ Nsoma DigLibs - Architectural Design
 
 This document outlines the core architecture, data isolation strategy, and key technical flows of the **Nsoma DigLibs** platform.
 
