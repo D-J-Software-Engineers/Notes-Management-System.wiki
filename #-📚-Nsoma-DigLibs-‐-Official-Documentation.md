@@ -1,4 +1,3 @@
-# 📚 Nsoma DigLibs - Official Documentation
 
 Welcome to the **Nsoma DigLibs** documentation. This guide covers everything from platform-level administration to student registration.
 
